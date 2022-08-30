@@ -1,0 +1,8 @@
+[Reporte Sprint2 Equipo_Los Primiparos_Grupo 9_10.pdf](https://github.com/LosPrimiparos/Ciclo3/files/9454322/Reporte.Sprint2.Equipo_Los.Primiparos_Grupo.9_10.pdf)
+[Seguimiento Daily-Grupo 9-10-MisiónTic-Ciclo3_29082022.pdf](https://github.com/LosPrimiparos/Ciclo3/files/9454323/Seguimiento.Daily-Grupo.9-10-MisionTic-Ciclo3_29082022.pdf)
+[Seguimiento Daily-Grupo 9-10-MisiónTic-Ciclo3_Los primiparos_24082022.pdf](https://github.com/LosPrimiparos/Ciclo3/files/9454324/Seguimiento.Daily-Grupo.9-10-MisionTic-Ciclo3_Los.primiparos_24082022.pdf)
+[Seguimiento Daily-Grupo 9-10-MisiónTic-Ciclo3_Los primiparos_25082022.pdf](https://github.com/LosPrimiparos/Ciclo3/files/9454325/Seguimiento.Daily-Grupo.9-10-MisionTic-Ciclo3_Los.primiparos_25082022.pdf)
+[Seguimiento Daily-Grupo 9-10-MisiónTic-Ciclo3_Los primiparos_26082022.pdf](https://github.com/LosPrimiparos/Ciclo3/files/9454326/Seguimiento.Daily-Grupo.9-10-MisionTic-Ciclo3_Los.primiparos_26082022.pdf)
+[Seguimiento Daily-Grupo 9-10-MisiónTic-Ciclo3_Los primiparos_27082022.pdf](https://github.com/LosPrimiparos/Ciclo3/files/9454327/Seguimiento.Daily-Grupo.9-10-MisionTic-Ciclo3_Los.primiparos_27082022.pdf)
+[Sprint1_LosPrimiparos.docx](https://github.com/LosPrimiparos/Ciclo3/files/9454328/Sprint1_LosPrimiparos.docx)
+[Sprint2_LosPrimiparos.docx](https://github.com/LosPrimiparos/Ciclo3/files/9454329/Sprint2_LosPrimiparos.docx)
